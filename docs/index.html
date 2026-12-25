@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Financials: a private finance tracker for Bangladesh</title>
+<meta name="description" content="Turns bank and bKash payment texts into a monthly picture of your money, without sending anything online. Try the demo on invented data.">
+<meta property="og:title" content="My Financials">
+<meta property="og:description" content="A private finance tracker for a laptop and an Android phone. Try the demo on invented data.">
+<meta property="og:image" content="https://sohanakbar.github.io/my-financials/images/social.png">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:Inter;src:url(inter.woff2) format("woff2");font-weight:400 700}
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 Inter,system-ui,sans-serif;color:#002244;background:#fff}
+main{max-width:1120px;margin:auto;padding:56px 24px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:64px;align-items:center}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.12;margin:20px 0 16px;letter-spacing:-.02em}h2{font-size:26px;margin:72px 0 12px}
+p,li{color:#44566b;max-width:62ch}ul{padding-left:20px}li{margin:8px 0}li b{color:#002244}
+.a{display:inline-block;background:#0071bc;color:#fff;padding:12px 20px;border-radius:6px;text-decoration:none;font-weight:600;margin-top:12px}.a:focus-visible{outline:3px solid #002244;outline-offset:2px}
+.ph{border:10px solid #002244;border-radius:36px;overflow:hidden;height:760px;max-width:100%}iframe{border:0;width:100%;height:100%;display:block}
+img.s{width:100%;height:auto;border:1px solid #d5dce3;border-radius:8px;display:block;margin:16px 0 24px}small{color:#5b6b7d;display:block;text-align:center;margin-top:12px}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr);gap:40px}.ph{width:min(400px,100%);margin:auto}main{padding:32px 16px}}
+</style>
+</head>
+<body><main>
+<div class="top"><div><img src="icon.png" width="56" height="56" alt="">
+<h1>Know where your money went</h1>
+<p>My Financials turns the payment texts from two banks and bKash into a clear monthly picture, on a Windows laptop and an Android phone. Nothing is sent online.</p>
+<ul><li><b>Automatic:</b> payment texts become sorted entries</li><li><b>Fast:</b> a cash payment takes a tap and an amount</li><li><b>Private:</b> the phone app has no internet permission, and the laptop file is encrypted</li></ul>
+<a class="a" href="https://github.com/sohanakbar/my-financials">See the code on GitHub</a></div>
+<div><div class="ph"><iframe src="demo.html" title="Demo of the phone app with invented data"></iframe></div><small>Try it: this is the phone app, running on invented data</small></div></div>
+<h2>On the laptop</h2><p>The phone's history moves over by USB cable. The laptop shows trends, compares each month with your usual, and helps you plan.</p>
+<img class="s" src="images/laptop-home.jpg" width="1264" height="805" alt="Laptop home page with sample figures: expected savings, money in and out, and spending against a usual month">
+<img class="s" src="images/laptop-cash-flow.jpg" width="1264" height="805" alt="Laptop cash flow page with sample figures: a donut of categories, money in and out by month, and a map of where the salary went">
+<p>All figures on this page are invented.</p>
+</main></body></html>

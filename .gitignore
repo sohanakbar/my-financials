@@ -1,0 +1,26 @@
+# Private: never upload
+/data/
+/phone/signing/
+/private.json
+/phone/private.json
+*.vault
+*.mfp
+*.p12
+*.jks
+*.keystore
+password.txt
+# Test texts copied from real bank messages
+/phone/test/fake-phone.js
+/phone/test/page/
+# Working files, old copies, design samples
+/work/
+/.claude/
+/mockup.html
+/* THEMES.html
+/* OPTIONS.html
+# Tools (about 940 MB) and build results
+/android-tools/
+/phone/out/
+__pycache__/
+*.pyc
+*.log

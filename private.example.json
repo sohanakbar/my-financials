@@ -1,0 +1,17 @@
+{
+ "ends": {
+  "111": "sav",
+  "222": "loan"
+ },
+ "areas": [
+  "riverside"
+ ],
+ "shops": [
+  {
+   "k": "coffee",
+   "find": "blue ?cup",
+   "name": "Blue Cup"
+  }
+ ],
+ "oldAccounts": {}
+}
